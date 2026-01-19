@@ -17,6 +17,7 @@ You should have received a copy of the GNU General Public License
 along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
 
+#ifdef CONFIG_BUILD_ICAM_MINI
 #include "sdkconfig.h"
 #include "video.h"
 #include "esp_system.h"
@@ -735,3 +736,4 @@ static IRAM_ATTR void render_pixels_grey_8bpp()
     }
 
 }
+#endif
